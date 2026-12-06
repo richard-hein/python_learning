@@ -1,8 +1,8 @@
 # Python Fast-Track
 
-A structured, hands-on Python learning journey focused on building practical software engineering and AI engineering skills.
+A structured, hands-on Python learning journey focused on practical software engineering and AI engineering.
 
-This repository documents my progress from Python fundamentals to practical AI engineering, with exercises, code examples, notes, and projects.
+This repository documents my progress from Python fundamentals to building AI-powered applications, with exercises, code examples, notes, experiments, and practical projects.
 
 The goal is not simply to learn Python syntax. It is to understand how Python works, write maintainable code, and apply it to real-world AI engineering problems.
 
@@ -12,7 +12,7 @@ The goal is not simply to learn Python syntax. It is to understand how Python wo
 
 I'm primarily focused on backend software engineering with **Java, Spring Boot, TypeScript, and Node.js**.
 
-I'm learning Python as a supporting skill for AI engineering, particularly:
+I'm learning Python to develop practical AI engineering skills, particularly in:
 
 - Retrieval-Augmented Generation (RAG)
 - Model Context Protocol (MCP)
@@ -22,27 +22,27 @@ I'm learning Python as a supporting skill for AI engineering, particularly:
 - Model customization and fine-tuning
 - AI data preparation and evaluation
 
-My team primarily uses **Express.js and TypeScript** for backend development and **Amazon Bedrock** for managed foundation-model inference and customization.
+My professional direction combines backend engineering with modern AI application development. My team primarily uses **Express.js and TypeScript** for backend development, with **Amazon Bedrock** for managed foundation-model capabilities.
 
-Therefore, this curriculum focuses on Python's strengths in the AI/ML ecosystem rather than treating Python as another general-purpose backend language I need to master.
+Python plays an important supporting role in this ecosystem, particularly for data processing, model experimentation, evaluation, and AI/ML tooling.
 
-I already have backend development experience, so this curriculum emphasizes Python-specific concepts and practical differences rather than unnecessarily repeating concepts I understand from Java and TypeScript.
+Since I already have backend development experience, this curriculum prioritizes Python-specific concepts and practical AI engineering skills rather than unnecessarily repeating general backend concepts.
 
 ## Learning Methodology
 
-Each lesson follows a consistent learning process:
+Each lesson follows a focused learning process:
 
-1. Learn one focused concept at a time.
+1. Learn one concept at a time.
 2. Understand the underlying mechanics when important.
 3. Compare Python concepts with Java and TypeScript.
-4. Study practical AI engineering examples.
+4. Explore practical AI engineering applications.
 5. Complete exercises independently.
-6. Review mistakes and improve the implementation.
-7. Write short notes for future revision.
+6. Review mistakes and improve implementations.
+7. Write concise notes for future revision.
 
 **Study target:** Approximately 20–30 minutes per focused session.
 
-The priority is understanding and practical application, not rushing through lessons.
+The priority is understanding, practical application, and long-term retention.
 
 ---
 
@@ -50,7 +50,9 @@ The priority is understanding and practical application, not rushing through les
 
 ## Phase 1 — Python Fundamentals
 
-**Goal:** Develop confidence writing and understanding Python code.
+**Goal:** Build a strong understanding of Python syntax, language features, and core programming concepts.
+
+<badge>Completed</badge>
 
 | Lesson | Topic                                                 | Status    |
 | ------ | ----------------------------------------------------- | --------- |
@@ -61,32 +63,36 @@ The priority is understanding and practical application, not rushing through les
 | 05     | Unpacking and Enumerate                               | Completed |
 | 06     | Exception Handling                                    | Completed |
 | 07     | Modules, Packages and Imports                         | Completed |
-| 08     | Classes, Objects, Constructors and `self`             | Next      |
-| 09     | OOP: Inheritance, Composition and Polymorphism        | Planned   |
-| 10     | Special Methods, Dataclasses and Properties           | Planned   |
-| 11     | Type Hints and Modern Python Typing                   | Planned   |
-| 12     | Iterators, Generators and Decorators                  | Planned   |
+| 08     | Classes, Objects, Constructors and `self`             | Completed |
+| 09     | OOP: Inheritance, Composition and Polymorphism        | Completed |
+| 10     | Special Methods, Dataclasses and Properties           | Completed |
+| 11     | Type Hints and Modern Python Typing                   | Completed |
+| 12     | Iterators, Generators and Decorators                  | Completed |
 
 ## Phase 2 — Practical Python Development
 
-**Goal:** Understand Python's development ecosystem and acquire the language skills needed for AI engineering.
+**Goal:** Understand Python's development ecosystem and acquire the practical skills needed for AI engineering.
 
-| Lesson | Topic                                                  | Status      |
-| ------ | ------------------------------------------------------ | ----------- |
-| 13     | Virtual Environments, pip and Dependency Management    | Completed   |
-| 14     | Project Structure and Configuration Management         | Completed   |
-| 15     | File Handling, JSON and CSV                            | Completed   |
-| 16     | Environment Variables and Secrets                      | Completed   |
-| 17     | HTTP Requests and REST API Integration                 | Completed   |
-| 18     | Asynchronous Programming: async, await and Event Loops | In Progress |
-| 19     | Concurrency: Threading, Multiprocessing and asyncio    | Planned     |
-| 20     | Logging, Debugging and Testing with pytest             | Planned     |
+<badge>Core lessons completed</badge>
+
+| Lesson | Topic                                                  | Status           |
+| ------ | ------------------------------------------------------ | ---------------- |
+| 13     | Virtual Environments, pip and Dependency Management    | Completed        |
+| 14     | Project Structure and Configuration Management         | Completed        |
+| 15     | File Handling, JSON and CSV                            | Completed        |
+| 16     | Environment Variables and Secrets                      | Completed        |
+| 17     | HTTP Requests and REST API Integration                 | Completed        |
+| 18     | Asynchronous Programming: async, await and Event Loops | Exercise Pending |
+| 19     | Concurrency: Threading, Multiprocessing and asyncio    | Planned          |
+| 20     | Logging, Debugging and Testing with pytest             | Planned          |
 
 ## Phase 3 — Python Backend Development
 
 **Goal:** Understand how Python backend services work and retain the ability to build separate Python services when needed.
 
-This phase is currently deprioritized because the main application backend will use Express.js and TypeScript.
+<badge>Paused</badge>
+
+This phase is currently deprioritized because the primary application backend will use Express.js and TypeScript.
 
 | Lesson | Topic                                          | Status                |
 | ------ | ---------------------------------------------- | --------------------- |
@@ -98,8 +104,6 @@ This phase is currently deprioritized because the main application backend will 
 
 ### FastAPI Progress — Resume Point
 
-FastAPI learning is paused, not abandoned.
-
 **Concepts already covered:**
 
 - Creating a FastAPI application.
@@ -108,82 +112,86 @@ FastAPI learning is paused, not abandoned.
 - Automatic request validation.
 - Field constraints using `Field()`.
 - Email validation using `EmailStr`.
-- FastAPI's automatic validation error responses (HTTP 422).
+- FastAPI validation error responses (HTTP 422).
 - Dependency Injection using `Depends()`.
 - Dependency providers and dependency resolution.
 - Dependency caching within a single request.
 - Constructor injection and loose coupling.
 - Basic nested dependency concepts.
 
-**Where we left off:**
+**Remaining work:**
 
-- We introduced nested dependencies but haven't completed a practical implementation.
-- We started asynchronous programming with `async def`, `await`, and `asyncio`.
-- We haven't completed the first async exercise yet.
+- Complete the pending asynchronous programming exercise.
+- Understand nested dependencies and dependency graphs.
+- Explore FastAPI-specific asynchronous behavior.
+- Learn middleware, application lifespan, and background tasks.
+- Explore database integration when a practical use case requires it.
 
-**When resuming FastAPI:**
-
-1. Finish the pending async exercise.
-2. Understand nested dependencies and dependency graphs.
-3. Explore FastAPI-specific async behavior.
-4. Learn middleware, application lifespan, and background tasks.
-5. Explore database integration when a practical use case requires it.
-
-Avoid repeating basic backend concepts such as REST, DTO separation, request validation principles, and dependency injection fundamentals unless a Python-specific difference requires deeper explanation.
+FastAPI can be resumed when a Python backend service becomes useful for a real project.
 
 ---
 
 ## Phase 4 — Data Processing for AI Engineering
 
-**Goal:** Learn how to prepare, inspect, transform, and validate datasets for AI applications and model customization.
+**Goal:** Understand how to prepare, inspect, transform, and validate datasets for AI applications and model customization.
 
-| Lesson | Topic                                           | Status  |
-| ------ | ----------------------------------------------- | ------- |
-| 26     | NumPy Fundamentals                              | Planned |
-| 27     | Pandas Fundamentals                             | Next    |
-| 28     | Data Cleaning and Transformation                | Planned |
-| 29     | Working with CSV, JSONL and Structured Datasets | Planned |
-| 30     | Dataset Preparation for Model Customization     | Planned |
-| 31     | Training and Validation Dataset Splitting       | Planned |
+<badge>Completed</badge>
+
+| Lesson | Topic                                           | Status    |
+| ------ | ----------------------------------------------- | --------- |
+| 26     | NumPy Fundamentals                              | Completed |
+| 27     | Pandas Fundamentals                             | Completed |
+| 28     | Data Cleaning and Transformation                | Completed |
+| 29     | Working with CSV, JSONL and Structured Datasets | Completed |
+| 30     | Dataset Preparation for Model Customization     | Completed |
+| 31     | Training and Validation Dataset Splitting       | Completed |
 
 ## Phase 5 — Large Language Model Fundamentals
 
-**Goal:** Understand how LLMs work before building applications around them.
+**Goal:** Understand the fundamentals of LLMs before building applications around them.
 
-| Topic                                 | Status  |
-| ------------------------------------- | ------- |
-| Tokens and Tokenization               | Planned |
-| Embeddings and Vector Representations | Planned |
-| Transformer Architecture              | Planned |
-| Attention Mechanism                   | Planned |
-| Model Inference and Sampling          | Planned |
-| Context Windows and Quantization      | Planned |
-| Foundation Models and Model Families  | Planned |
+<badge>Completed</badge>
+
+| Topic                                 | Status    |
+| ------------------------------------- | --------- |
+| Tokens and Tokenization               | Completed |
+| Embeddings and Vector Representations | Completed |
+| Transformer Architecture              | Completed |
+| Attention Mechanism                   | Completed |
+| Model Inference and Sampling          | Completed |
+| Context Windows and Quantization      | Completed |
+| Foundation Models and Model Families  | Completed |
 
 ## Phase 6 — Hugging Face and Model Customization
 
-**Goal:** Understand the model ecosystem and learn the fundamentals behind fine-tuning, while prioritizing Amazon Bedrock for practical managed customization.
+**Goal:** Understand the model ecosystem and learn the fundamentals behind pretrained models, inference, and fine-tuning.
 
-| Topic                                    | Status  |
-| ---------------------------------------- | ------- |
-| Hugging Face Hub and Transformers        | Planned |
-| Hugging Face Datasets                    | Planned |
-| Understanding Pretrained Models          | Planned |
-| Supervised Fine-Tuning (SFT)             | Planned |
-| LoRA and QLoRA Fundamentals              | Planned |
-| PEFT                                     | Planned |
-| Training Parameters and Evaluation       | Planned |
-| Understanding Ollama and Local Inference | Planned |
+<badge>Completed</badge>
+
+| Topic                                    | Status    |
+| ---------------------------------------- | --------- |
+| Hugging Face Hub and Transformers        | Completed |
+| Hugging Face Datasets                    | Completed |
+| Understanding Pretrained Models          | Completed |
+| Supervised Fine-Tuning (SFT)             | Completed |
+| LoRA and QLoRA Fundamentals              | Completed |
+| PEFT                                     | Completed |
+| Training Parameters and Evaluation       | Completed |
+| Understanding Ollama and Local Inference | Completed |
+
+Practical model customization and larger experiments remain future hands-on milestones.
 
 Deep PyTorch internals and building training infrastructure from scratch are not current priorities.
 
 ## Phase 7 — Amazon Bedrock
 
-**Goal:** Learn how to use AWS-managed foundation models and customization capabilities in real applications.
+**Goal:** Understand how to use AWS-managed foundation models and customization capabilities in real applications.
+
+<badge color="success">Up Next</badge>
 
 | Topic                               | Status  |
 | ----------------------------------- | ------- |
-| Amazon Bedrock Fundamentals         | Planned |
+| Amazon Bedrock Fundamentals         | Next    |
 | Foundation Model Inference          | Planned |
 | Bedrock APIs and SDK Integration    | Planned |
 | Model Customization and Fine-Tuning | Planned |
@@ -194,7 +202,19 @@ Deep PyTorch internals and building training infrastructure from scratch are not
 | Bedrock Agents and Guardrails       | Planned |
 | Cost, Quotas and Model Selection    | Planned |
 
-Practical focus: managed model inference, supported customization methods, dataset preparation, model evaluation, and integration with the company's AI applications.
+**Learning approach:**
+
+The initial learning stage focuses on concepts, architecture, API workflows, and integration examples without requiring an AWS account.
+
+Hands-on AWS implementation will follow when account access is available.
+
+Practical focus:
+
+- Managed foundation-model inference.
+- Model selection and supported customization methods.
+- Dataset preparation and evaluation.
+- IAM permissions and secure AWS integration.
+- Integrating Bedrock with Express.js and TypeScript.
 
 ## Phase 8 — Retrieval-Augmented Generation (RAG)
 
@@ -234,7 +254,7 @@ Practical focus: managed model inference, supported customization methods, datas
 
 ## Phase 10 — Production AI Engineering
 
-**Goal:** Build reliable, secure, and maintainable AI-powered applications.
+**Goal:** Build reliable, secure, maintainable AI-powered applications.
 
 | Topic                                           | Status  |
 | ----------------------------------------------- | ------- |
@@ -248,6 +268,36 @@ Practical focus: managed model inference, supported customization methods, datas
 | Reliability, Retries and Error Handling         | Planned |
 | Docker and Deployment                           | Planned |
 | Production AI Architecture                      | Planned |
+
+---
+
+# Capstone Project — AI-Powered LMS Assistant
+
+The practical goal of this learning journey is to progressively build an AI-powered Learning Management System assistant.
+
+The project will connect the concepts from Phases 7–10 to a realistic application.
+
+**Planned technology stack:**
+
+- Express.js and TypeScript for the application backend.
+- Amazon Bedrock for foundation-model inference.
+- Python for data preparation and model experimentation.
+- PostgreSQL and vector search for application and retrieval data.
+- RAG for answering questions using school documents.
+- MCP for connecting AI applications to external tools.
+- Agentic workflows for multi-step tasks.
+- Docker and AWS for deployment.
+
+**Potential capabilities:**
+
+- Answer questions from students, parents, teachers, and administrators.
+- Search school policies and educational documents with references.
+- Retrieve authorized student information through backend tools.
+- Maintain conversation context and history.
+- Integrate external systems through MCP.
+- Support controlled multi-step AI workflows.
+
+The project will be developed incrementally as each relevant concept is learned.
 
 ---
 
@@ -279,5 +329,6 @@ I want to understand:
 - When to use one approach over another.
 - How to build maintainable systems.
 - How to integrate AI capabilities into real-world applications.
+- How to design, evaluate, and operate reliable AI-powered systems.
 
 **The long-term goal is to combine strong backend engineering fundamentals with practical AI engineering skills.**
